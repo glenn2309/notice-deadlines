@@ -1,0 +1,7 @@
+{
+  "adminEmail": "glenn@nqprojects.com.au",
+  "adminName": "Glenn Jones, NQ Project Services",
+  "contracts": [
+    { "id": "T00280", "label": "T00280 Soley Road Culvert Replacement", "file": "contracts/T00280.json" }
+  ]
+}

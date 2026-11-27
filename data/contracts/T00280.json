@@ -1,0 +1,348 @@
+{
+ "id": "T00280",
+ "name": "Soley Road Culvert Replacement",
+ "principal": "Tablelands Regional Council",
+ "contractor": "Terranovus Civil",
+ "form": "AS 4000-1997 as amended (Annexure Part B)",
+ "dateCompletion": "2026-06-26",
+ "localHolidays": [
+  {
+   "date": "2026-06-30",
+   "name": "Atherton Show"
+  },
+  {
+   "date": "2027-06-29",
+   "name": "Atherton Show"
+  }
+ ],
+ "localHolidayNote": "Shown as a Tablelands region show holiday on the Qld Government list. Confirm it applies to the site.",
+ "businessDay": "Mon–Fri, excluding Qld public holidays",
+ "events": [
+  {
+   "g": "Something has happened on site"
+  },
+  {
+   "id": "delay",
+   "name": "Something will probably delay the works",
+   "d0": "Date you became aware",
+   "steps": [
+    {
+     "c": "T04",
+     "t": "Notice of delay",
+     "cl": "cl 34.2",
+     "to": "Superintendent and Principal",
+     "r": {
+      "t": "prompt"
+     }
+    },
+    {
+     "c": "T05",
+     "t": "Claim for extension of time",
+     "cl": "cl 34.3",
+     "to": "Superintendent",
+     "r": {
+      "t": "bd",
+      "n": 10
+     },
+     "miss": "No EOT; liquidated damages $1,500/day (Item 24). For a continuing delay, claim again for each further period."
+    }
+   ]
+  },
+  {
+   "id": "delayP",
+   "name": "Delay caused by the Principal, Superintendent or a variation",
+   "d0": "Date you became aware",
+   "steps": [
+    {
+     "c": "T04",
+     "t": "Notice of delay",
+     "cl": "cl 34.2",
+     "to": "Superintendent and Principal",
+     "r": {
+      "t": "prompt"
+     }
+    },
+    {
+     "c": "T05",
+     "t": "Claim for extension of time",
+     "cl": "cl 34.3",
+     "to": "Superintendent",
+     "r": {
+      "t": "bd",
+      "n": 10
+     },
+     "miss": "No EOT; liquidated damages $1,500/day (Item 24)."
+    },
+    {
+     "c": "T08",
+     "t": "Notice of claim: delay costs",
+     "cl": "cl 34.9, 41.1, 41.2(b)",
+     "to": "Principal and Superintendent",
+     "r": {
+      "t": "bd",
+      "n": 45
+     },
+     "note": "Capped at $500 per working day (Item 26A); weather days excluded (cl 34.9(b)). Then particulars (T09) within 28 days.",
+     "miss": "The claim is barred."
+    }
+   ]
+  },
+  {
+   "id": "var",
+   "name": "Told to do extra or different work, not by a written variation",
+   "d0": "Date of the direction",
+   "steps": [
+    {
+     "c": "T02",
+     "t": "Request for written direction",
+     "cl": "cl 20, 36.1",
+     "to": "Superintendent",
+     "r": {
+      "t": "prompt"
+     }
+    },
+    {
+     "c": "T07",
+     "t": "Notice that a direction is a variation",
+     "cl": "cl 36.4",
+     "to": "Superintendent",
+     "r": {
+      "t": "bd",
+      "n": 5
+     },
+     "miss": "Principal not liable for the extra work."
+    }
+   ]
+  },
+  {
+   "id": "latent",
+   "name": "Ground conditions differ from what could be expected",
+   "d0": "Date you found it",
+   "steps": [
+    {
+     "c": "T03",
+     "t": "Notice of latent condition",
+     "cl": "cl 25.2",
+     "to": "Superintendent",
+     "r": {
+      "t": "prompt"
+     },
+     "note": "Before the condition is disturbed where possible. Spec 8.17 excludes claims for excavated materials."
+    },
+    {
+     "c": "T03",
+     "t": "Latest notice before costs are lost",
+     "cl": "cl 25.3",
+     "to": "Superintendent",
+     "r": {
+      "t": "bd",
+      "n": 5
+     },
+     "miss": "Costs incurred more than 5 business days before the notice are not paid."
+    }
+   ]
+  },
+  {
+   "id": "disc",
+   "name": "A document is wrong, unclear or inconsistent",
+   "d0": "Date you found it",
+   "steps": [
+    {
+     "c": "T01",
+     "t": "Notice of discrepancy",
+     "cl": "cl 8.1",
+     "to": "Superintendent",
+     "r": {
+      "t": "prompt"
+     },
+     "note": "Before building from it."
+    }
+   ]
+  },
+  {
+   "id": "disp",
+   "name": "You disagree with a Superintendent direction or decision",
+   "d0": "Date the direction was given",
+   "steps": [
+    {
+     "c": "T13",
+     "t": "Notice of dispute",
+     "cl": "cl 42.1, 42.5",
+     "to": "Principal and Superintendent",
+     "r": {
+      "t": "bd",
+      "n": 25
+     },
+     "note": "Keep working while it is resolved (cl 42.1).",
+     "miss": "The direction is deemed accepted and can never be disputed."
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "name": "You want money for anything else (breach, extra costs)",
+   "d0": "Date you became aware",
+   "steps": [
+    {
+     "c": "T08",
+     "t": "Notice of claim (prescribed notice)",
+     "cl": "cl 41.1, 41.2(b)",
+     "to": "Principal and Superintendent",
+     "r": {
+      "t": "bd",
+      "n": 45
+     },
+     "note": "Basis of the claim and itemised or estimated quantum. Then particulars (T09) within 28 days of serving it.",
+     "miss": "The claim is barred."
+    }
+   ]
+  },
+  {
+   "id": "npv",
+   "name": "You received an NPV or a Show Cause notice",
+   "d0": "Date received",
+   "manual": true,
+   "steps": [
+    {
+     "c": "T06 / T14",
+     "t": "Response to NPV (cl 36.2) or Show Cause (cl 39.3)",
+     "cl": "cl 36.2 / 39.3",
+     "to": "Superintendent / Principal",
+     "r": {
+      "t": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "g": "Something you sent or received"
+  },
+  {
+   "id": "t08",
+   "name": "You served a notice of claim (T08)",
+   "d0": "Date T08 was served",
+   "steps": [
+    {
+     "c": "T09",
+     "t": "Particulars of claim",
+     "cl": "cl 41.3",
+     "to": "Principal and Superintendent",
+     "r": {
+      "t": "cd",
+      "n": 28
+     },
+     "miss": "The notice is taken as the whole claim."
+    }
+   ]
+  },
+  {
+   "id": "eot",
+   "name": "You submitted an EOT claim (T05)",
+   "d0": "Date T05 was served",
+   "steps": [
+    {
+     "c": "",
+     "t": "Superintendent decision on EOT due",
+     "cl": "cl 34.5",
+     "to": "From Superintendent",
+     "r": {
+      "t": "bd",
+      "n": 20
+     },
+     "exp": true,
+     "note": "No decision is not an automatic grant: chase it."
+    }
+   ]
+  },
+  {
+   "id": "rfi",
+   "name": "You sent a request for information",
+   "d0": "Date RFI sent",
+   "steps": [
+    {
+     "c": "",
+     "t": "RFI response expected",
+     "cl": "Spec 4.2",
+     "to": "From Superintendent",
+     "r": {
+      "t": "bd",
+      "n": 5
+     },
+     "exp": true,
+     "note": "Best endeavours only. Chase it if it affects the program."
+    }
+   ]
+  },
+  {
+   "id": "pc",
+   "name": "You submitted a progress claim (T10)",
+   "d0": "Date claim submitted",
+   "steps": [
+    {
+     "c": "",
+     "t": "Progress certificate (payment schedule) due",
+     "cl": "cl 37.2",
+     "to": "From Superintendent",
+     "r": {
+      "t": "bd",
+      "n": 15
+     },
+     "exp": true
+    },
+    {
+     "c": "",
+     "t": "Payment due if a building contract",
+     "cl": "cl 37.2, BIF Act",
+     "to": "From Principal",
+     "r": {
+      "t": "bd",
+      "n": 15
+     },
+     "exp": true,
+     "note": "Payment period is 15 BD for a building contract, otherwise 25 BD."
+    },
+    {
+     "c": "",
+     "t": "Payment due (latest)",
+     "cl": "cl 37.2, BIF Act",
+     "to": "From Principal",
+     "r": {
+      "t": "bd",
+      "n": 25
+     },
+     "exp": true
+    }
+   ]
+  },
+  {
+   "id": "cert",
+   "name": "You received a progress certificate",
+   "d0": "Date certificate received",
+   "steps": [
+    {
+     "c": "",
+     "t": "Tax invoice for the certified amount",
+     "cl": "cl 37.2",
+     "to": "Principal",
+     "r": {
+      "t": "bd",
+      "n": 5
+     }
+    },
+    {
+     "c": "",
+     "t": "Adjudication application (if certified less than claimed)",
+     "cl": "BIF Act s 79",
+     "to": "Adjudication registry",
+     "r": {
+      "t": "bd",
+      "n": 30
+     },
+     "note": "Get advice early.",
+     "miss": "The right to adjudicate this claim is lost."
+    }
+   ]
+  }
+ ],
+ "footer": "Time limits are those of Contract T00280 as amended. A guide only, not legal advice."
+}
