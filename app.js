@@ -143,8 +143,8 @@ function calc(){
     '<h4>'+(r.c?'<span class="tag">'+esc(r.c)+'</span>':'<span class="tag exp">'+(r.exp?'Expect':'Do')+'</span>')+esc(r.t)+'</h4>'+
     '<p class="meta">'+esc(r.exp?r.to:'To: '+r.to)+' · '+esc(r.cl)+' · '+esc(r.rule)+'</p>'+
     (r.note?'<p class="meta">'+esc(r.note)+'</p>':'')+(r.miss?'<p class="miss">If missed: '+esc(r.miss)+'</p>':'')+
-    '<div class="acts"><button type="button" class="btn '+(added[k]?'done':'pri')+'" data-a="cal" data-i="'+i+'">'+(added[k]?'Added to calendar':'Add to calendar')+'</button>'+
-    (r.exp?'':'<button type="button" class="btn'+(added['w'+k]?' done':'')+'" data-a="warn" data-i="'+i+'">'+(added['w'+k]?'Warning added':'Add early warning')+'</button>')+'</div></div>';
+    '<div class="acts"><button type="button" class="btn '+(added[k]?'done':'pri')+'" data-a="cal" data-i="'+i+'">'+(added[k]?'Entry opened':'Add to calendar')+'</button>'+
+    (r.exp?'':'<button type="button" class="btn'+(added['w'+k]?' done':'')+'" data-a="warn" data-i="'+i+'">'+(added['w'+k]?'Warning opened':'Add early warning')+'</button>')+'</div></div>';
   }).join('');
 }
 function msg(t,k){var m=$('#np-msg');m.textContent=t;m.className='msg '+(k||'')}
